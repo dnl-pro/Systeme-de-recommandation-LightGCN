@@ -1,0 +1,19 @@
+# Environnement virtuel
+venv/
+
+# Outputs lourds (embeddings)
+outputs/embeddings/
+outputs/*.pkl
+outputs/*.npy
+
+# Clé TMDB
+.streamlit/secrets.toml
+app/.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dataset (trop lourd pour GitHub)
+data/

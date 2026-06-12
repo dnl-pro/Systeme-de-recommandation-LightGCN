@@ -1,0 +1,11 @@
+{
+  "recall_20": 0.2463,
+  "ndcg_20": 0.3175,
+  "recall_10": 0.1648,
+  "ndcg_10": 0.3209,
+  "n_users": 610,
+  "n_items": 3650,
+  "n_interactions": 90274,
+  "embedding_dim": 64,
+  "n_layers": 3
+}
